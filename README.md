@@ -1,6 +1,6 @@
-# Deucarian Session API Integration
+# KernKit Session API Integration
 
-`com.deucarian.session.api-integration` connects Deucarian Session to Deucarian API authentication. Version `1.2.0` provides API 2.0-compatible, backend-neutral, credential-safe token endpoint profiles and adapters.
+`com.deucarian.session.api-integration` connects KernKit Session to KernKit API authentication. Version `1.2.0` provides API 2.0-compatible, backend-neutral, credential-safe token endpoint profiles and adapters.
 
 Use it when an application needs either:
 
