@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.session.api-integration",
-  "displayName": "Deucarian Session API Integration",
+  "displayName": "KernKit Session API Integration",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
